@@ -1,7 +1,7 @@
-Usecrane – Crypto Payments & Remittance (Architecture & Contribution Case Study)
+Crane – Crypto Payments & Remittance (Architecture & Contribution Case Study)
 Overview
 
-Usecrane is a financial platform that enables freelancers, businesses, and individuals to receive international payments in cryptocurrency and convert them quickly into local currency (like Nigerian naira) with minimal fees and fast settlement. The product focuses on accessibility, speed, and simplicity for users who may not have deep crypto knowledge.
+Crane is a financial platform that enables freelancers, businesses, and individuals to receive international payments in cryptocurrency and convert them quickly into local currency (like Nigerian naira) with minimal fees and fast settlement. The product focuses on accessibility, speed, and simplicity for users who may not have deep crypto knowledge.
 
 This repository serves as a public architecture and contribution case study. The production codebase is private.
 
@@ -15,11 +15,11 @@ Conversion into local currency can be complex or costly
 
 Fees and processing times often reduce the value received
 
-Usecrane was built to simplify this experience by giving users a fast, easy way to receive global crypto payments and convert to naira or other local currency instantly without requiring deep crypto expertise.
+Crane was built to simplify this experience by giving users a fast, easy way to receive global crypto payments and convert to naira or other local currency instantly without requiring deep crypto expertise.
 
 Solution
 
-Usecrane’s product offering includes:
+Crane’s product offering includes:
 
 International payment receipts: Users receive payments from clients anywhere in cryptocurrency
 
@@ -33,7 +33,7 @@ These features make cross-border earning and remittance fast, reliable, and acce
 
 My Role
 
-My involvement with Usecrane spans different phases of the product’s development:
+My involvement with Crane spans different phases of the product’s development:
 
 Built and maintained an earlier version of the web landing page to support user acquisition and product engagement
 
@@ -80,7 +80,7 @@ Coordinating backend changes with other engineers while maintaining consistency
 
 Impact
 
-Enabled Usecrane to establish a strong web presence tied to user acquisition
+Enabled Crane to establish a strong web presence tied to user acquisition
 
 Supported backend development that improves product reliability and performance
 
